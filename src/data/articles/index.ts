@@ -19,6 +19,7 @@ import { article as quinceaneraLimo } from "./quinceanera-limo-san-francisco";
 import { article as oracleParkEvent } from "./oracle-park-event-transportation";
 import { article as levisStadiumCharter } from "./levis-stadium-charter-sprinter-rental";
 import { article as chaseCenterEvent } from "./chase-center-event-limo-service";
+import { article as sprinterWithDriver } from "./sprinter-van-rental-with-driver-vs-without";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -48,6 +49,7 @@ export const articles: Article[] = [
   oracleParkEvent,
   levisStadiumCharter,
   chaseCenterEvent,
+  sprinterWithDriver,
 ];
 
 export function getArticle(slug: string): Article | undefined {
