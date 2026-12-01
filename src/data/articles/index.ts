@@ -21,6 +21,7 @@ import { article as levisStadiumCharter } from "./levis-stadium-charter-sprinter
 import { article as chaseCenterEvent } from "./chase-center-event-limo-service";
 import { article as sprinterWithDriver } from "./sprinter-van-rental-with-driver-vs-without";
 import { article as sedanVsSuv } from "./sedan-vs-suv-airport-transfer";
+import { article as funeralLimo } from "./funeral-limousine-service-bay-area";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -52,6 +53,7 @@ export const articles: Article[] = [
   chaseCenterEvent,
   sprinterWithDriver,
   sedanVsSuv,
+  funeralLimo,
 ];
 
 export function getArticle(slug: string): Article | undefined {
