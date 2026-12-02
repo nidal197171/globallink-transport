@@ -22,6 +22,7 @@ import { article as chaseCenterEvent } from "./chase-center-event-limo-service";
 import { article as sprinterWithDriver } from "./sprinter-van-rental-with-driver-vs-without";
 import { article as sedanVsSuv } from "./sedan-vs-suv-airport-transfer";
 import { article as funeralLimo } from "./funeral-limousine-service-bay-area";
+import { article as roadshowSF } from "./financial-roadshow-transportation-san-francisco";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -54,6 +55,7 @@ export const articles: Article[] = [
   sprinterWithDriver,
   sedanVsSuv,
   funeralLimo,
+  roadshowSF,
 ];
 
 export function getArticle(slug: string): Article | undefined {
