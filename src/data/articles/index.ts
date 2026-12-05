@@ -25,6 +25,7 @@ import { article as funeralLimo } from "./funeral-limousine-service-bay-area";
 import { article as roadshowSF } from "./financial-roadshow-transportation-san-francisco";
 import { article as hourlyCharter } from "./hourly-charter-limo-how-it-works";
 import { article as sfToSacramento } from "./san-francisco-to-sacramento-car-service";
+import { article as bestSfoCarService } from "./best-sfo-car-service";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -60,6 +61,7 @@ export const articles: Article[] = [
   roadshowSF,
   hourlyCharter,
   sfToSacramento,
+  bestSfoCarService,
 ];
 
 export function getArticle(slug: string): Article | undefined {

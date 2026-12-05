@@ -119,7 +119,7 @@ export const article: Article = {
     { t: "h2", text: "What Does an SJC Airport Pickup Cost?" },
     {
       t: "p",
-      text: "There's no single flat fare — the price depends on the vehicle, the distance and time of day, and whether it's a point-to-point transfer or an hourly charter. Hourly bookings carry a 4-hour minimum: sedans from $85/hr, SUVs and limousines from $120/hr, Sprinters from $120/hr, luxury Sprinters from $140/hr, limo Sprinters from $160/hr.",
+      text: "Airport transfers are flat fare, and the sedan fares are published: **SJC to San Jose North $128 all-in, to Santa Clara $115, to San Francisco $284, to Oakland Downtown $223 and to Napa $533** — one-way, sedan, with the 20% gratuity, 10% fuel surcharge and 5% booking fee already included. The full table is on the [SJC airport limo page](/sjc-airport-limo). Hourly bookings are different: they carry a 4-hour minimum, sedans from $85/hr, SUVs and limousines from $120/hr, Sprinters from $120/hr, luxury Sprinters from $140/hr, limo Sprinters from $160/hr.",
     },
     {
       t: "p",

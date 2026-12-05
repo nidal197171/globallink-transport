@@ -62,6 +62,25 @@ export function ServicePage({ path }: { path: ServicePath }) {
             <p className="service-rates-note">A 20% gratuity, 10% fuel surcharge and 5% booking fee are added at checkout. Airport transfers are quoted instantly — no surge pricing, ever.</p>
           </div>
         </section>
+        {service.flatFares && service.flatFares.rows.length > 0 && (
+          <section className="service-rates" aria-label={`Flat fares from ${service.flatFares.airport}`}>
+            <div className="wrap service-rates-inner">
+              <h2>Flat fares from {service.flatFares.airport} — sedan, all-in</h2>
+              <p>Airport transfers are always flat fare: the price is fixed when you book and never surges. These sedan fares are all-in — 20% gratuity, 10% fuel surcharge and 5% booking fee included. One-way, per vehicle.</p>
+              <table>
+                <thead>
+                  <tr><th scope="col">Destination</th><th scope="col">Sedan flat fare</th></tr>
+                </thead>
+                <tbody>
+                  {service.flatFares.rows.map((row) => (
+                    <tr key={row.destination}><td>{row.destination}</td><td>${row.fare}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="service-rates-note">The most-booked destinations are listed here. The <a href="/flat-fares.html">full flat-fare list</a> covers all 108 cities from {service.flatFares.airport}, and the instant quote on the homepage gives the exact fare for any vehicle and any city.</p>
+            </div>
+          </section>
+        )}
         {service.faqs && service.faqs.length > 0 && (
           <section className="service-faqs" aria-label="Frequently asked questions">
             <div className="wrap service-faqs-inner">

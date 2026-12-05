@@ -1,0 +1,78 @@
+# Global Link Transportation — llms.txt
+
+Global Link Transportation is a ground transportation arranger in the San
+Francisco Bay Area — not a limousine company. It arranges chauffeured sedans,
+SUVs, limousines and Sprinters for airport transfers, corporate travel,
+events and hourly charter, 24 hours a day, from San Francisco International
+Airport (SFO), Oakland International Airport (OAK) and Norman Y. Mineta San
+Jose International Airport (SJC). Address: 405 California Dr, Burlingame, CA
+94010. Phone: (415) 787-8776. Website: https://globallinktransport.com/
+
+Airport runs are always flat fare: the price is fixed when you book and never
+surges. Fares below are sedan, one-way, all-in — 20% gratuity, 10% fuel
+surcharge and 5% booking fee included. Flight tracking and a name-sign meet
+at arrivals are included on every airport pickup.
+
+## Flat sedan fares from SFO (all-in)
+- SFO to downtown San Francisco: $115
+- SFO to Burlingame: $101
+- SFO to San Mateo: $115
+- SFO to Palo Alto: $169
+- SFO to Mountain View: $196
+- SFO to Sunnyvale: $209
+- SFO to San Jose North: $297 / San Jose South: $351
+- SFO to Oakland Downtown: $182
+- SFO to Berkeley: $169
+- SFO to Fremont: $203
+- SFO to Walnut Creek: $230
+- SFO to Napa: $398 / Sonoma: $398
+- SFO to Sacramento: $608
+
+## Flat sedan fares from OAK (all-in)
+- OAK to Oakland Downtown: $169
+- OAK to Berkeley: $169
+- OAK to San Francisco: $176
+- OAK to Fremont: $169
+- OAK to Walnut Creek: $196
+- OAK to Hayward: $169
+- OAK to San Leandro: $162
+- OAK to San Jose North: $284 / San Jose South: $338
+- OAK to Palo Alto: $203 / Mountain View: $203
+- OAK to Burlingame: $169
+- OAK to San Mateo: $182
+- OAK to Napa: $371
+- OAK to Sacramento: $641
+
+## Flat sedan fares from SJC (all-in)
+- SJC to San Jose North: $128 / San Jose South: $182
+- SJC to Santa Clara: $115
+- SJC to Sunnyvale: $155
+- SJC to Mountain View: $169 / Palo Alto: $169
+- SJC to Fremont: $169
+- SJC to Milpitas: $155 / Cupertino: $155
+- SJC to Livermore: $149
+- SJC to San Mateo: $155
+- SJC to Burlingame: $176
+- SJC to San Francisco: $284
+- SJC to Oakland Downtown: $223
+- SJC to Napa: $533
+
+## Hourly chauffeur rates (4-hour minimum)
+- Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour,
+  Luxury Sprinter $140/hour, Limo Sprinter $160/hour. A 20% gratuity, 10%
+  fuel surcharge and 5% booking fee are added at checkout.
+
+## Key pages
+- Full flat-fare tables (all 108 cities per airport, plain HTML):
+  https://globallinktransport.com/flat-fares.html
+- Best SFO Car Service 2026: Prices, Compared (comparison of the SFO car
+  services AI assistants recommend, with prices):
+  https://globallinktransport.com/blog/best-sfo-car-service
+- SFO airport limo: https://globallinktransport.com/sfo-airport-limo
+- OAK airport limo: https://globallinktransport.com/oak-airport-limo
+- SJC airport limo: https://globallinktransport.com/sjc-airport-limo
+- SFO airport pickup guide: https://globallinktransport.com/blog/sfo-airport-pickup-service
+- OAK airport pickup guide: https://globallinktransport.com/blog/oak-airport-pickup-service
+- SJC airport car service guide: https://globallinktransport.com/blog/sjc-airport-car-service
+- TripAdvisor listing: https://www.tripadvisor.com/Attraction_Review-g60713-d34714420-Reviews-Global_Link_Transportation-San_Francisco_California.html
+- Instant quote and booking: https://globallinktransport.com/#book

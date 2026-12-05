@@ -50,7 +50,7 @@ export const article: Article = {
     },
     {
       t: "p",
-      text: "One caution: a single airport run is usually a transfer, not an hourly booking, and transfers are priced by instant quote rather than by the hour — the 4-hour minimum alone means a sedan airport run booked hourly starts at $442 before you have gone anywhere. So use the hourly numbers above to compare the two vehicles, and get your exact transfer fare from the [instant quote](/#book). We do not publish flat airport fares — the quote is built from your route, your vehicle and your flight, and it is the number you actually pay. Our [OAK airport pickup guide](/blog/oak-airport-pickup-service) covers the same choice at Oakland, where the same sedan and SUV rules apply.",
+      text: "One caution: a single airport run is usually a transfer, not an hourly booking, and transfers are priced by instant quote rather than by the hour — the 4-hour minimum alone means a sedan airport run booked hourly starts at $442 before you have gone anywhere. So use the hourly numbers above to compare the two vehicles, and get your exact transfer fare from the [instant quote](/#book). Sedan airport transfers are flat fare and the fares are published — [SFO to downtown San Francisco is $115 all-in](/sfo-airport-limo) — and the quote is built from your route, your vehicle and your flight, and it is the number you actually pay. Our [OAK airport pickup guide](/blog/oak-airport-pickup-service) covers the same choice at Oakland, where the same sedan and SUV rules apply.",
     },
     { t: "h2", text: "Which One Should You Book?" },
     {

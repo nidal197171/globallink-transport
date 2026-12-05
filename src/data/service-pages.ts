@@ -12,6 +12,16 @@ export interface ServicePageData {
   paragraphs: readonly string[];
   /** City/service-specific FAQs — rendered only when present. */
   faqs?: readonly ServiceFaq[];
+  /**
+   * Published sedan flat fares for airport transfers, all-in
+   * (20% gratuity + 10% fuel + 5% booking included). Rendered as a
+   * table when present; fares come from AIRPORT_RATES in globallink.ts
+   * (sedan base × 1.35, rounded) — never hand-typed from elsewhere.
+   */
+  flatFares?: {
+    airport: string;
+    rows: readonly { destination: string; fare: number }[];
+  };
 }
 
 export const SERVICE_PAGES = {
@@ -27,6 +37,26 @@ export const SERVICE_PAGES = {
       "For business arrivals in San Francisco, executive car service and corporate transportation connect the airport with hotels, offices, meetings, and conferences. A town car or limousine suits individual travelers, while group transportation can include a charter bus or bus rental for a larger visiting team. Our chauffeur network coordinates airport car service and onward ground transportation, so an SFO airport transfer fits into your wider Bay Area itinerary.",
       "An SFO airport limo reservation can also start a wedding limo itinerary, prom limo evening, or wine country tours from San Francisco. Arrange luxury car service for a Napa Valley wine tour or Sonoma wine tours and wine tasting, or ask about party bus options for a group celebration. Book your airport transfer on the homepage and choose the vehicle and journey that suit your Bay Area plans, from black car and town car rides to limousine transportation.",
     ],
+    flatFares: {
+      airport: "SFO",
+      rows: [
+        { destination: "San Francisco", fare: 115 },
+        { destination: "Burlingame", fare: 101 },
+        { destination: "San Mateo", fare: 115 },
+        { destination: "Palo Alto", fare: 169 },
+        { destination: "Mountain View", fare: 196 },
+        { destination: "Sunnyvale", fare: 209 },
+        { destination: "San Jose North", fare: 297 },
+        { destination: "San Jose South", fare: 351 },
+        { destination: "Oakland Downtown", fare: 182 },
+        { destination: "Berkeley", fare: 169 },
+        { destination: "Fremont", fare: 203 },
+        { destination: "Walnut Creek", fare: 230 },
+        { destination: "Napa", fare: 398 },
+        { destination: "Sonoma", fare: 398 },
+        { destination: "Sacramento", fare: 608 },
+      ],
+    },
     faqs: [
       {
         question: "Where does my driver meet me at SFO?",
@@ -47,6 +77,116 @@ export const SERVICE_PAGES = {
         question: "Can an SFO pickup start a Napa wine tour or a wedding day?",
         answer:
           "Yes. An SFO airport transfer can connect straight on to a Napa Valley or Sonoma wine tour, a wedding venue, or a hotel, with the same chauffeur and vehicle — book the onward journey with your airport transfer.",
+      },
+    ],
+  },
+  "/oak-airport-limo": {
+    title: "OAK Airport Limo & Black Car Service | Global Link",
+    description: "OAK airport limo and black car service. Flight tracking, meet & greet, fixed fares. Book your Oakland airport transfer online.",
+    h1: "OAK Airport Limo & Black Car Service",
+    image: "/images/services/airport.jpg",
+    alt: "Airport chauffeured transportation",
+    paragraphs: [
+      "Global Link Transportation arranges OAK airport limo and black car service between Oakland International Airport and destinations across the East Bay, San Francisco, and the Bay Area. Oakland International Airport — officially Oakland San Francisco Bay Airport — is the Bay Area's quieter airport: two terminals side by side, about 9.2 million passengers a year, small enough that you can get from the plane to the curb in minutes. Choose a sedan, limousine, or town car for your airport transfer, with a professional chauffeur handling the ground transportation. Our airport car service provides fixed fares with no surge pricing, whether your Oakland airport journey is for business, a celebration, or a return home.",
+      "Flight tracking helps your chauffeur coordinate OAK airport pickup around flight delays and early arrivals. Include your flight information when booking your airport transfer, and confirm the terminal and meeting location with dispatch before pickup. Meet & greet can be selected for your reservation; follow your confirmed pickup instructions at the airport terminals. Southwest Airlines — OAK's largest carrier, carrying roughly 80% of the airport's passengers — flies most of its departures from Terminal 2, and OAK airport limo service pairs that arrival coordination with black car comfort and luxury car service throughout the Bay Area.",
+      "For East Bay arrivals, OAK is often the faster airport before the drive even starts: downtown Oakland is about 15–20 minutes away, Berkeley about 20–25 minutes, downtown San Francisco roughly 25–45 minutes via the Bay Bridge, and San Jose about 45–55 minutes via I-880. A town car or limousine suits individual travelers, while group transportation can include a charter bus or bus rental for a larger visiting team. Our chauffeur network coordinates airport car service and onward ground transportation, so an OAK airport transfer fits into your wider Bay Area itinerary.",
+      "An OAK airport limo reservation can also start a Napa Valley wine tour — the shortest airport-to-Napa drive of the three Bay Area airports, about 1 hour to 1 hour 15 minutes in normal traffic — a Sonoma wine tour, a wedding weekend, or a concert night at the Oakland Arena, the Fox Theater, or the Paramount Theatre. Arrange luxury car service for a Napa Valley wine tour or Sonoma wine tours and wine tasting, or ask about party bus options for a group celebration. Book your airport transfer on the homepage and choose the vehicle and journey that suit your Bay Area plans, from black car and town car rides to limousine transportation.",
+    ],
+    flatFares: {
+      airport: "OAK",
+      rows: [
+        { destination: "Oakland Downtown", fare: 169 },
+        { destination: "Berkeley", fare: 169 },
+        { destination: "San Francisco", fare: 176 },
+        { destination: "Fremont", fare: 169 },
+        { destination: "Walnut Creek", fare: 196 },
+        { destination: "Hayward", fare: 169 },
+        { destination: "San Leandro", fare: 162 },
+        { destination: "San Jose North", fare: 284 },
+        { destination: "San Jose South", fare: 338 },
+        { destination: "Palo Alto", fare: 203 },
+        { destination: "Mountain View", fare: 203 },
+        { destination: "Burlingame", fare: 169 },
+        { destination: "San Mateo", fare: 182 },
+        { destination: "Napa", fare: 371 },
+        { destination: "Sacramento", fare: 641 },
+      ],
+    },
+    faqs: [
+      {
+        question: "Where does my driver meet me at OAK?",
+        answer:
+          "With meet & greet selected, your chauffeur waits at arrivals with a name sign. OAK has two terminals, Terminal 1 and Terminal 2, off I-880 via Hegenberger Road. Flight tracking keeps pickup coordinated around delays and early arrivals — confirm the terminal and meeting location with dispatch before pickup and follow your confirmed pickup instructions at the terminal.",
+      },
+      {
+        question: "What happens if my flight is delayed?",
+        answer:
+          "Your chauffeur tracks your flight and coordinates pickup around the delay, so a late arrival does not mean a missed ride. Include your airline and flight number when booking so dispatch can follow the flight.",
+      },
+      {
+        question: "Do I need to give my flight number to book an OAK pickup?",
+        answer:
+          "Yes. Airport pickups require your airline and flight number — a single field at booking — so your chauffeur can track the flight and be at the terminal when you land.",
+      },
+      {
+        question: "Is OAK closer than SFO for Napa Valley?",
+        answer:
+          "Yes. OAK is the shortest airport-to-Napa drive of the three Bay Area airports — about 1 hour to 1 hour 15 minutes in normal traffic — which is why many wine-country travelers book the OAK pickup as the first leg of a wine tour, with the car staying with them between wineries.",
+      },
+    ],
+  },
+  "/sjc-airport-limo": {
+    title: "SJC Airport Limo & Black Car Service | Global Link",
+    description: "SJC airport limo and black car service. Flight tracking, meet & greet, fixed fares. Book your San Jose airport transfer online.",
+    h1: "SJC Airport Limo & Black Car Service",
+    image: "/images/services/airport.jpg",
+    alt: "Airport chauffeured transportation",
+    paragraphs: [
+      "Global Link Transportation arranges SJC airport limo and black car service between Norman Y. Mineta San Jose International Airport and destinations across Silicon Valley, San Francisco, and the Bay Area. SJC sits just north of downtown San Jose, so the airport run is short — about 5–10 minutes to downtown — and the valley is right there: Palo Alto about 20–25 minutes, SFO about 45–60 minutes via US-101, and downtown San Francisco about an hour. Choose a sedan, limousine, or town car for your airport transfer, with a professional chauffeur handling the ground transportation. Our airport car service provides fixed fares with no surge pricing, whether your San Jose airport journey is for business, a conference, or a return home.",
+      "Flight tracking helps your chauffeur coordinate SJC airport pickup around flight delays and early arrivals. Include your flight information when booking your airport transfer, and confirm the terminal and meeting location with dispatch before pickup. Meet & greet can be selected for your reservation; follow your confirmed pickup instructions at the airport terminals. SJC airport limo service pairs that arrival coordination with black car comfort and luxury car service throughout Silicon Valley.",
+      "For Silicon Valley arrivals, SJC is the faster door: drop-offs cover downtown San Jose hotels and the San Jose McEnery Convention Center, the SAP Center, San Jose State University, Santana Row, Diridon Station, and offices across North San Jose and the Golden Triangle, plus Levi's Stadium in neighboring Santa Clara. A town car or limousine suits individual travelers, while group transportation can include a charter bus or bus rental for a larger visiting team. Our chauffeur network coordinates airport car service and onward ground transportation, so an SJC airport transfer fits into your wider Bay Area itinerary.",
+      "An SJC airport limo reservation can also start a corporate roadshow across Silicon Valley — a day that starts at a North San Jose campus, runs through meetings in Palo Alto and Mountain View, and ends at SFO is routine here — a Napa Valley or Sonoma wine tour, or a wedding weekend. Arrange luxury car service for a Napa Valley wine tour or Sonoma wine tours and wine tasting, or ask about party bus options for a group celebration. Book your airport transfer on the homepage and choose the vehicle and journey that suit your Bay Area plans, from black car and town car rides to limousine transportation.",
+    ],
+    flatFares: {
+      airport: "SJC",
+      rows: [
+        { destination: "San Jose North", fare: 128 },
+        { destination: "San Jose South", fare: 182 },
+        { destination: "Santa Clara", fare: 115 },
+        { destination: "Sunnyvale", fare: 155 },
+        { destination: "Mountain View", fare: 169 },
+        { destination: "Palo Alto", fare: 169 },
+        { destination: "Fremont", fare: 169 },
+        { destination: "Milpitas", fare: 155 },
+        { destination: "Cupertino", fare: 155 },
+        { destination: "Livermore", fare: 149 },
+        { destination: "San Mateo", fare: 155 },
+        { destination: "Burlingame", fare: 176 },
+        { destination: "San Francisco", fare: 284 },
+        { destination: "Oakland Downtown", fare: 223 },
+        { destination: "Napa", fare: 533 },
+      ],
+    },
+    faqs: [
+      {
+        question: "Where does my driver meet me at SJC?",
+        answer:
+          "With meet & greet selected, your chauffeur waits at arrivals with a name sign. Flight tracking keeps pickup coordinated around delays and early arrivals — confirm the terminal and meeting location with dispatch before pickup and follow your confirmed pickup instructions at the terminal.",
+      },
+      {
+        question: "What happens if my flight is delayed?",
+        answer:
+          "Your chauffeur tracks your flight and coordinates pickup around the delay, so a late arrival does not mean a missed ride. Include your airline and flight number when booking so dispatch can follow the flight.",
+      },
+      {
+        question: "Do I need to give my flight number to book an SJC pickup?",
+        answer:
+          "Yes. Airport pickups require your airline and flight number — a single field at booking — so your chauffeur can track the flight and be at the terminal when you land.",
+      },
+      {
+        question: "Can an SJC pickup start a Silicon Valley roadshow?",
+        answer:
+          "Yes. A roadshow that starts at a North San Jose campus, runs through meetings in Palo Alto and Mountain View, and ends at SFO is a routine day here — book it as an hourly chauffeur and the car stays with you between stops.",
       },
     ],
   },

@@ -8,7 +8,19 @@
   </url>
   <url>
     <loc>https://globallinktransport.com/sfo-airport-limo</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://globallinktransport.com/oak-airport-limo</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://globallinktransport.com/sjc-airport-limo</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -261,6 +273,12 @@
   <url>
     <loc>https://globallinktransport.com/blog/san-francisco-to-sacramento-car-service</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://globallinktransport.com/blog/best-sfo-car-service</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

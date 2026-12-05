@@ -124,7 +124,7 @@ export const article: Article = {
     { t: "h2", text: "What Does an OAK Airport Pickup Cost?" },
     {
       t: "p",
-      text: "There's no single flat fare — the price depends on the vehicle, the distance and time of day, and whether the trip is a point-to-point transfer or an hourly charter. Hourly bookings carry a 4-hour minimum: sedans from $85/hr, SUVs and limousines from $120/hr, Sprinters from $120/hr, luxury Sprinters from $140/hr, and limo Sprinters from $160/hr.",
+      text: "Airport transfers are flat fare, and the sedan fares are published: **OAK to Oakland Downtown $169 all-in, to San Francisco $176, to San Jose North $284, to Napa $371 and to Sacramento $641** — one-way, sedan, with the 20% gratuity, 10% fuel surcharge and 5% booking fee already included. The full table is on the [OAK airport limo page](/oak-airport-limo). Hourly bookings are different: they carry a 4-hour minimum, sedans from $85/hr, SUVs and limousines from $120/hr, Sprinters from $120/hr, luxury Sprinters from $140/hr, and limo Sprinters from $160/hr.",
     },
     {
       t: "p",

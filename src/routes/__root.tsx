@@ -51,6 +51,11 @@ const LOCAL_BUSINESS_JSON_LD = {
     "Sacramento",
   ],
   email: "info@globallinktransport.com",
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 37.57969,
+    longitude: -122.34522,
+  },
   name: "Global Link Transportation",
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
@@ -59,7 +64,10 @@ const LOCAL_BUSINESS_JSON_LD = {
     opens: "00:00",
   },
   priceRange: "$$",
-  sameAs: ["https://www.instagram.com/global.link1"],
+  sameAs: [
+    "https://www.instagram.com/global.link1",
+    "https://www.tripadvisor.com/Attraction_Review-g60713-d34714420-Reviews-Global_Link_Transportation-San_Francisco_California.html",
+  ],
   telephone: "+1-415-787-8776",
   url: "https://globallinktransport.com/",
 };

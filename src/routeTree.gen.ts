@@ -16,6 +16,7 @@ import { Route as BerkeleyLimoServiceRouteImport } from './routes/berkeley-limo-
 import { Route as BurlingameLimoServiceRouteImport } from './routes/burlingame-limo-service'
 import { Route as CorporateTransportationRouteImport } from './routes/corporate-transportation'
 import { Route as FremontLimoServiceRouteImport } from './routes/fremont-limo-service'
+import { Route as OakAirportLimoRouteImport } from './routes/oak-airport-limo'
 import { Route as OaklandLimoServiceRouteImport } from './routes/oakland-limo-service'
 import { Route as PaloAltoLimoServiceRouteImport } from './routes/palo-alto-limo-service'
 import { Route as PayRouteImport } from './routes/pay'
@@ -27,6 +28,7 @@ import { Route as SfoToNapaLimoRouteImport } from './routes/sfo-to-napa-limo'
 import { Route as SfoToPaloAltoLimoRouteImport } from './routes/sfo-to-palo-alto-limo'
 import { Route as SfoToSanFranciscoLimoRouteImport } from './routes/sfo-to-san-francisco-limo'
 import { Route as SfoToSanJoseLimoRouteImport } from './routes/sfo-to-san-jose-limo'
+import { Route as SjcAirportLimoRouteImport } from './routes/sjc-airport-limo'
 import { Route as WalnutCreekLimoServiceRouteImport } from './routes/walnut-creek-limo-service'
 import { Route as WeddingLimoRouteImport } from './routes/wedding-limo'
 import { Route as WineCountryToursRouteImport } from './routes/wine-country-tours'
@@ -66,6 +68,11 @@ const CorporateTransportationRoute = CorporateTransportationRouteImport.update({
 const FremontLimoServiceRoute = FremontLimoServiceRouteImport.update({
   id: '/fremont-limo-service',
   path: '/fremont-limo-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OakAirportLimoRoute = OakAirportLimoRouteImport.update({
+  id: '/oak-airport-limo',
+  path: '/oak-airport-limo',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OaklandLimoServiceRoute = OaklandLimoServiceRouteImport.update({
@@ -123,6 +130,11 @@ const SfoToSanJoseLimoRoute = SfoToSanJoseLimoRouteImport.update({
   path: '/sfo-to-san-jose-limo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SjcAirportLimoRoute = SjcAirportLimoRouteImport.update({
+  id: '/sjc-airport-limo',
+  path: '/sjc-airport-limo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WalnutCreekLimoServiceRoute = WalnutCreekLimoServiceRouteImport.update({
   id: '/walnut-creek-limo-service',
   path: '/walnut-creek-limo-service',
@@ -157,6 +169,7 @@ export interface FileRoutesByFullPath {
   '/burlingame-limo-service': typeof BurlingameLimoServiceRoute
   '/corporate-transportation': typeof CorporateTransportationRoute
   '/fremont-limo-service': typeof FremontLimoServiceRoute
+  '/oak-airport-limo': typeof OakAirportLimoRoute
   '/oakland-limo-service': typeof OaklandLimoServiceRoute
   '/palo-alto-limo-service': typeof PaloAltoLimoServiceRoute
   '/pay': typeof PayRoute
@@ -168,6 +181,7 @@ export interface FileRoutesByFullPath {
   '/sfo-to-palo-alto-limo': typeof SfoToPaloAltoLimoRoute
   '/sfo-to-san-francisco-limo': typeof SfoToSanFranciscoLimoRoute
   '/sfo-to-san-jose-limo': typeof SfoToSanJoseLimoRoute
+  '/sjc-airport-limo': typeof SjcAirportLimoRoute
   '/walnut-creek-limo-service': typeof WalnutCreekLimoServiceRoute
   '/wedding-limo': typeof WeddingLimoRoute
   '/wine-country-tours': typeof WineCountryToursRoute
@@ -182,6 +196,7 @@ export interface FileRoutesByTo {
   '/burlingame-limo-service': typeof BurlingameLimoServiceRoute
   '/corporate-transportation': typeof CorporateTransportationRoute
   '/fremont-limo-service': typeof FremontLimoServiceRoute
+  '/oak-airport-limo': typeof OakAirportLimoRoute
   '/oakland-limo-service': typeof OaklandLimoServiceRoute
   '/palo-alto-limo-service': typeof PaloAltoLimoServiceRoute
   '/pay': typeof PayRoute
@@ -193,6 +208,7 @@ export interface FileRoutesByTo {
   '/sfo-to-palo-alto-limo': typeof SfoToPaloAltoLimoRoute
   '/sfo-to-san-francisco-limo': typeof SfoToSanFranciscoLimoRoute
   '/sfo-to-san-jose-limo': typeof SfoToSanJoseLimoRoute
+  '/sjc-airport-limo': typeof SjcAirportLimoRoute
   '/walnut-creek-limo-service': typeof WalnutCreekLimoServiceRoute
   '/wedding-limo': typeof WeddingLimoRoute
   '/wine-country-tours': typeof WineCountryToursRoute
@@ -208,6 +224,7 @@ export interface FileRoutesById {
   '/burlingame-limo-service': typeof BurlingameLimoServiceRoute
   '/corporate-transportation': typeof CorporateTransportationRoute
   '/fremont-limo-service': typeof FremontLimoServiceRoute
+  '/oak-airport-limo': typeof OakAirportLimoRoute
   '/oakland-limo-service': typeof OaklandLimoServiceRoute
   '/palo-alto-limo-service': typeof PaloAltoLimoServiceRoute
   '/pay': typeof PayRoute
@@ -219,6 +236,7 @@ export interface FileRoutesById {
   '/sfo-to-palo-alto-limo': typeof SfoToPaloAltoLimoRoute
   '/sfo-to-san-francisco-limo': typeof SfoToSanFranciscoLimoRoute
   '/sfo-to-san-jose-limo': typeof SfoToSanJoseLimoRoute
+  '/sjc-airport-limo': typeof SjcAirportLimoRoute
   '/walnut-creek-limo-service': typeof WalnutCreekLimoServiceRoute
   '/wedding-limo': typeof WeddingLimoRoute
   '/wine-country-tours': typeof WineCountryToursRoute
@@ -235,6 +253,7 @@ export interface FileRouteTypes {
     | '/burlingame-limo-service'
     | '/corporate-transportation'
     | '/fremont-limo-service'
+    | '/oak-airport-limo'
     | '/oakland-limo-service'
     | '/palo-alto-limo-service'
     | '/pay'
@@ -246,6 +265,7 @@ export interface FileRouteTypes {
     | '/sfo-to-palo-alto-limo'
     | '/sfo-to-san-francisco-limo'
     | '/sfo-to-san-jose-limo'
+    | '/sjc-airport-limo'
     | '/walnut-creek-limo-service'
     | '/wedding-limo'
     | '/wine-country-tours'
@@ -260,6 +280,7 @@ export interface FileRouteTypes {
     | '/burlingame-limo-service'
     | '/corporate-transportation'
     | '/fremont-limo-service'
+    | '/oak-airport-limo'
     | '/oakland-limo-service'
     | '/palo-alto-limo-service'
     | '/pay'
@@ -271,6 +292,7 @@ export interface FileRouteTypes {
     | '/sfo-to-palo-alto-limo'
     | '/sfo-to-san-francisco-limo'
     | '/sfo-to-san-jose-limo'
+    | '/sjc-airport-limo'
     | '/walnut-creek-limo-service'
     | '/wedding-limo'
     | '/wine-country-tours'
@@ -285,6 +307,7 @@ export interface FileRouteTypes {
     | '/burlingame-limo-service'
     | '/corporate-transportation'
     | '/fremont-limo-service'
+    | '/oak-airport-limo'
     | '/oakland-limo-service'
     | '/palo-alto-limo-service'
     | '/pay'
@@ -296,6 +319,7 @@ export interface FileRouteTypes {
     | '/sfo-to-palo-alto-limo'
     | '/sfo-to-san-francisco-limo'
     | '/sfo-to-san-jose-limo'
+    | '/sjc-airport-limo'
     | '/walnut-creek-limo-service'
     | '/wedding-limo'
     | '/wine-country-tours'
@@ -311,6 +335,7 @@ export interface RootRouteChildren {
   BurlingameLimoServiceRoute: typeof BurlingameLimoServiceRoute
   CorporateTransportationRoute: typeof CorporateTransportationRoute
   FremontLimoServiceRoute: typeof FremontLimoServiceRoute
+  OakAirportLimoRoute: typeof OakAirportLimoRoute
   OaklandLimoServiceRoute: typeof OaklandLimoServiceRoute
   PaloAltoLimoServiceRoute: typeof PaloAltoLimoServiceRoute
   PayRoute: typeof PayRoute
@@ -322,6 +347,7 @@ export interface RootRouteChildren {
   SfoToPaloAltoLimoRoute: typeof SfoToPaloAltoLimoRoute
   SfoToSanFranciscoLimoRoute: typeof SfoToSanFranciscoLimoRoute
   SfoToSanJoseLimoRoute: typeof SfoToSanJoseLimoRoute
+  SjcAirportLimoRoute: typeof SjcAirportLimoRoute
   WalnutCreekLimoServiceRoute: typeof WalnutCreekLimoServiceRoute
   WeddingLimoRoute: typeof WeddingLimoRoute
   WineCountryToursRoute: typeof WineCountryToursRoute
@@ -378,6 +404,13 @@ declare module '@tanstack/react-router' {
       path: '/fremont-limo-service'
       fullPath: '/fremont-limo-service'
       preLoaderRoute: typeof FremontLimoServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oak-airport-limo': {
+      id: '/oak-airport-limo'
+      path: '/oak-airport-limo'
+      fullPath: '/oak-airport-limo'
+      preLoaderRoute: typeof OakAirportLimoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/oakland-limo-service': {
@@ -457,6 +490,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SfoToSanJoseLimoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sjc-airport-limo': {
+      id: '/sjc-airport-limo'
+      path: '/sjc-airport-limo'
+      fullPath: '/sjc-airport-limo'
+      preLoaderRoute: typeof SjcAirportLimoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/walnut-creek-limo-service': {
       id: '/walnut-creek-limo-service'
       path: '/walnut-creek-limo-service'
@@ -503,6 +543,7 @@ const rootRouteChildren: RootRouteChildren = {
   BurlingameLimoServiceRoute: BurlingameLimoServiceRoute,
   CorporateTransportationRoute: CorporateTransportationRoute,
   FremontLimoServiceRoute: FremontLimoServiceRoute,
+  OakAirportLimoRoute: OakAirportLimoRoute,
   OaklandLimoServiceRoute: OaklandLimoServiceRoute,
   PaloAltoLimoServiceRoute: PaloAltoLimoServiceRoute,
   PayRoute: PayRoute,
@@ -514,6 +555,7 @@ const rootRouteChildren: RootRouteChildren = {
   SfoToPaloAltoLimoRoute: SfoToPaloAltoLimoRoute,
   SfoToSanFranciscoLimoRoute: SfoToSanFranciscoLimoRoute,
   SfoToSanJoseLimoRoute: SfoToSanJoseLimoRoute,
+  SjcAirportLimoRoute: SjcAirportLimoRoute,
   WalnutCreekLimoServiceRoute: WalnutCreekLimoServiceRoute,
   WeddingLimoRoute: WeddingLimoRoute,
   WineCountryToursRoute: WineCountryToursRoute,

@@ -85,7 +85,7 @@ export const article: Article = {
     { t: "h2", text: "What Does an SFO Airport Pickup Cost?" },
     {
       t: "p",
-      text: "There's no single flat fare, because the price depends on real variables:",
+      text: "Sedan airport transfers are flat fare, and the fares are published: **SFO to downtown San Francisco is $115 all-in, to Burlingame $101, to Palo Alto $169, to San Jose North $297, to Napa $398 and to Sacramento $608** — one-way, sedan, with the 20% gratuity, 10% fuel surcharge and 5% booking fee already included. The full table is on the [SFO airport limo page](/sfo-airport-limo). The fare to your city depends on real variables:",
     },
     {
       t: "ul",
@@ -97,7 +97,7 @@ export const article: Article = {
     },
     {
       t: "p",
-      text: "Rather than guessing from a rate card, the fastest route to an exact number is the [instant quote on globallinktransport.com](/#book) — enter your pickup and drop-off, pick your vehicle, and see the price before you pay anything. If you'd rather talk it through, call (415) 787-8776.",
+      text: "For any vehicle and any city, the fastest route to an exact number is the [instant quote on globallinktransport.com](/#book) — enter your pickup and drop-off, pick your vehicle, and see the price before you pay anything. If you'd rather talk it through, call (415) 787-8776.",
     },
     { t: "h2", text: "Choosing the Right Vehicle" },
     {
