@@ -24,7 +24,7 @@ export const article: Article = {
     { t: "h2", text: "2. Commercial Insurance at the Right Level" },
     {
       t: "p",
-      text: "A TCP permit is only issued — and only renewed — once the carrier files proof of commercial liability insurance, and the CPUC suspends carriers whose coverage lapses. The minimums come from CPUC General Order 115-G and scale with the vehicle: at least $750,000 for a sedan or limousine, $1,500,000 for 9 to 15 passengers, and $5,000,000 for 16 or more. Ask for a certificate of insurance and check two things: the limit matches your vehicle, and the dates are current. A reputable company sends one within a day. The catch is the policy type: a personal auto policy excludes driving for hire, so a car running on one has no coverage at all with a paying passenger aboard. If the operator cannot produce a commercial certificate, there is no insurance behind the permit.",
+      text: "A TCP permit is only issued — and only renewed — once the carrier files proof of commercial liability insurance, and the CPUC suspends carriers whose coverage lapses. The minimums come from CPUC General Order 115-G and scale with the vehicle: at least $750,000 for a sedan, $1,500,000 for vehicles seating 8 to 15 passengers, and $5,000,000 for 16 or more. Ask for a certificate of insurance and check two things: the limit matches your vehicle, and the dates are current. A reputable company sends one within a day. The catch is the policy type: a personal auto policy excludes driving for hire, so a car running on one has no coverage at all with a paying passenger aboard. If the operator cannot produce a commercial certificate, there is no insurance behind the permit.",
     },
     { t: "h2", text: "3. Who Is Actually Driving" },
     {
@@ -79,7 +79,7 @@ export const article: Article = {
     },
     {
       q: "How much insurance should a limo or chauffeur company carry?",
-      a: "CPUC General Order 115-G sets the minimum commercial liability at $750,000 for a sedan or limousine, $1,500,000 for vehicles seating 9 to 15 passengers, and $5,000,000 for 16 or more. Ask for a certificate of insurance and check that the limit matches your vehicle and the dates are current. A personal auto policy excludes driving for hire, so a car running on one has no coverage while carrying a paying passenger.",
+      a: "CPUC General Order 115-G sets the minimum commercial liability at $750,000 for a sedan, $1,500,000 for vehicles seating 8 to 15 passengers, and $5,000,000 for 16 or more. Ask for a certificate of insurance and check that the limit matches your vehicle and the dates are current. A personal auto policy excludes driving for hire, so a car running on one has no coverage while carrying a paying passenger.",
     },
     {
       q: "Should a chauffeur be an employee or a contractor?",
