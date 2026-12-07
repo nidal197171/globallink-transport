@@ -28,6 +28,7 @@ import { article as sfToSacramento } from "./san-francisco-to-sacramento-car-ser
 import { article as bestSfoCarService } from "./best-sfo-car-service";
 import { article as sfToMonterey } from "./san-francisco-to-monterey-day-trip";
 import { article as napaToSfo } from "./napa-to-sfo-airport-transfer";
+import { article as chauffeurChecklist } from "./what-to-look-for-in-a-chauffeur-service";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -66,6 +67,7 @@ export const articles: Article[] = [
   bestSfoCarService,
   sfToMonterey,
   napaToSfo,
+  chauffeurChecklist,
 ];
 
 export function getArticle(slug: string): Article | undefined {
