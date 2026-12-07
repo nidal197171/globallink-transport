@@ -34,6 +34,8 @@ export const SITE = {
     phoneHref: "tel:+14157878776",
     /** Public contact email. */
     email: "info@globallinktransport.com",
+    /** Street address shown on the contact page. */
+    address: "405 California Dr, Burlingame, CA 94010",
   },
   market: {
     /** Metro/region name used in marketing copy, e.g. "Bay Area". */

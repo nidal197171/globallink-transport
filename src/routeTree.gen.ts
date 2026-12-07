@@ -14,6 +14,7 @@ import { Route as AffiliateRouteImport } from './routes/affiliate'
 import { Route as AgreementRouteImport } from './routes/agreement'
 import { Route as BerkeleyLimoServiceRouteImport } from './routes/berkeley-limo-service'
 import { Route as BurlingameLimoServiceRouteImport } from './routes/burlingame-limo-service'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CorporateTransportationRouteImport } from './routes/corporate-transportation'
 import { Route as FremontLimoServiceRouteImport } from './routes/fremont-limo-service'
 import { Route as OakAirportLimoRouteImport } from './routes/oak-airport-limo'
@@ -58,6 +59,11 @@ const BerkeleyLimoServiceRoute = BerkeleyLimoServiceRouteImport.update({
 const BurlingameLimoServiceRoute = BurlingameLimoServiceRouteImport.update({
   id: '/burlingame-limo-service',
   path: '/burlingame-limo-service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CorporateTransportationRoute = CorporateTransportationRouteImport.update({
@@ -167,6 +173,7 @@ export interface FileRoutesByFullPath {
   '/agreement': typeof AgreementRoute
   '/berkeley-limo-service': typeof BerkeleyLimoServiceRoute
   '/burlingame-limo-service': typeof BurlingameLimoServiceRoute
+  '/contact': typeof ContactRoute
   '/corporate-transportation': typeof CorporateTransportationRoute
   '/fremont-limo-service': typeof FremontLimoServiceRoute
   '/oak-airport-limo': typeof OakAirportLimoRoute
@@ -194,6 +201,7 @@ export interface FileRoutesByTo {
   '/agreement': typeof AgreementRoute
   '/berkeley-limo-service': typeof BerkeleyLimoServiceRoute
   '/burlingame-limo-service': typeof BurlingameLimoServiceRoute
+  '/contact': typeof ContactRoute
   '/corporate-transportation': typeof CorporateTransportationRoute
   '/fremont-limo-service': typeof FremontLimoServiceRoute
   '/oak-airport-limo': typeof OakAirportLimoRoute
@@ -222,6 +230,7 @@ export interface FileRoutesById {
   '/agreement': typeof AgreementRoute
   '/berkeley-limo-service': typeof BerkeleyLimoServiceRoute
   '/burlingame-limo-service': typeof BurlingameLimoServiceRoute
+  '/contact': typeof ContactRoute
   '/corporate-transportation': typeof CorporateTransportationRoute
   '/fremont-limo-service': typeof FremontLimoServiceRoute
   '/oak-airport-limo': typeof OakAirportLimoRoute
@@ -251,6 +260,7 @@ export interface FileRouteTypes {
     | '/agreement'
     | '/berkeley-limo-service'
     | '/burlingame-limo-service'
+    | '/contact'
     | '/corporate-transportation'
     | '/fremont-limo-service'
     | '/oak-airport-limo'
@@ -278,6 +288,7 @@ export interface FileRouteTypes {
     | '/agreement'
     | '/berkeley-limo-service'
     | '/burlingame-limo-service'
+    | '/contact'
     | '/corporate-transportation'
     | '/fremont-limo-service'
     | '/oak-airport-limo'
@@ -305,6 +316,7 @@ export interface FileRouteTypes {
     | '/agreement'
     | '/berkeley-limo-service'
     | '/burlingame-limo-service'
+    | '/contact'
     | '/corporate-transportation'
     | '/fremont-limo-service'
     | '/oak-airport-limo'
@@ -333,6 +345,7 @@ export interface RootRouteChildren {
   AgreementRoute: typeof AgreementRoute
   BerkeleyLimoServiceRoute: typeof BerkeleyLimoServiceRoute
   BurlingameLimoServiceRoute: typeof BurlingameLimoServiceRoute
+  ContactRoute: typeof ContactRoute
   CorporateTransportationRoute: typeof CorporateTransportationRoute
   FremontLimoServiceRoute: typeof FremontLimoServiceRoute
   OakAirportLimoRoute: typeof OakAirportLimoRoute
@@ -390,6 +403,13 @@ declare module '@tanstack/react-router' {
       path: '/burlingame-limo-service'
       fullPath: '/burlingame-limo-service'
       preLoaderRoute: typeof BurlingameLimoServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/corporate-transportation': {
@@ -541,6 +561,7 @@ const rootRouteChildren: RootRouteChildren = {
   AgreementRoute: AgreementRoute,
   BerkeleyLimoServiceRoute: BerkeleyLimoServiceRoute,
   BurlingameLimoServiceRoute: BurlingameLimoServiceRoute,
+  ContactRoute: ContactRoute,
   CorporateTransportationRoute: CorporateTransportationRoute,
   FremontLimoServiceRoute: FremontLimoServiceRoute,
   OakAirportLimoRoute: OakAirportLimoRoute,

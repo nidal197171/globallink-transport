@@ -53,6 +53,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
                 {l.label}
               </a>
             ))}
+            <Link to="/contact">Contact</Link>
           </nav>
           <div className="nav-cta">
             <a href={PHONE_HREF} className="btn btn-outline-dark">
@@ -84,6 +85,9 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
                 {l.label}
               </a>
             ))}
+            <Link to="/contact" className="mp-link" onClick={() => setMenuOpen(false)}>
+              Contact
+            </Link>
             <div className="mp-actions">
               <a href={PHONE_HREF} className="btn btn-outline-dark">
                 Call {PHONE}
@@ -126,6 +130,9 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
                 </li>
                 <li>
                   <a href={home ? "#faq" : "/#faq"}>FAQ</a>
+                </li>
+                <li>
+                  <Link to="/contact">Contact</Link>
                 </li>
                 <li>
                   <a href={home ? "#book" : "/#book"}>Rental agreement</a>
