@@ -31,6 +31,7 @@ import { article as napaToSfo } from "./napa-to-sfo-airport-transfer";
 import { article as chauffeurChecklist } from "./what-to-look-for-in-a-chauffeur-service";
 import { article as cruiseTerminal } from "./san-francisco-cruise-terminal-transportation";
 import { article as sfoToLakeTahoe } from "./sfo-to-lake-tahoe-car-service";
+import { article as sfToYosemite } from "./san-francisco-to-yosemite-day-trip";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -72,6 +73,7 @@ export const articles: Article[] = [
   chauffeurChecklist,
   cruiseTerminal,
   sfoToLakeTahoe,
+  sfToYosemite,
 ];
 
 export function getArticle(slug: string): Article | undefined {
