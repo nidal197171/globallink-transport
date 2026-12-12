@@ -33,6 +33,7 @@ import { article as cruiseTerminal } from "./san-francisco-cruise-terminal-trans
 import { article as sfoToLakeTahoe } from "./sfo-to-lake-tahoe-car-service";
 import { article as sfToYosemite } from "./san-francisco-to-yosemite-day-trip";
 import { article as sfoToSantaCruz } from "./sfo-to-santa-cruz-car-service";
+import { article as napaBachelorette } from "./napa-bachelorette-party-transportation";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -76,6 +77,7 @@ export const articles: Article[] = [
   sfoToLakeTahoe,
   sfToYosemite,
   sfoToSantaCruz,
+  napaBachelorette,
 ];
 
 export function getArticle(slug: string): Article | undefined {
