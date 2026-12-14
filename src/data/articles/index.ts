@@ -35,6 +35,7 @@ import { article as sfToYosemite } from "./san-francisco-to-yosemite-day-trip";
 import { article as sfoToSantaCruz } from "./sfo-to-santa-cruz-car-service";
 import { article as napaBachelorette } from "./napa-bachelorette-party-transportation";
 import { article as weddingGuestShuttle } from "./wedding-guest-shuttle-san-francisco";
+import { article as sfoToBigSur } from "./sfo-to-big-sur-car-service";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -80,6 +81,7 @@ export const articles: Article[] = [
   sfoToSantaCruz,
   napaBachelorette,
   weddingGuestShuttle,
+  sfoToBigSur,
 ];
 
 export function getArticle(slug: string): Article | undefined {
