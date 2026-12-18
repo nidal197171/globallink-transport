@@ -39,6 +39,7 @@ import { article as sfoToBigSur } from "./sfo-to-big-sur-car-service";
 import { article as muirWoods } from "./muir-woods-day-trip-from-san-francisco";
 import { article as sfoToSiliconValley } from "./sfo-to-silicon-valley-car-service";
 import { article as tipLimoDriver } from "./how-much-to-tip-a-limo-driver";
+import { article as sonomaSts } from "./sonoma-county-airport-sts-car-service";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -88,6 +89,7 @@ export const articles: Article[] = [
   muirWoods,
   sfoToSiliconValley,
   tipLimoDriver,
+  sonomaSts,
 ];
 
 export function getArticle(slug: string): Article | undefined {
