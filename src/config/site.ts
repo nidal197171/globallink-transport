@@ -21,9 +21,9 @@
 export const SITE = {
   brand: {
     /** Short name used in headers, logos, headlines. */
-    shortName: "Globallink",
+    shortName: "Global Link",
     /** Full legal name used in agreements, footers, page titles. */
-    legalName: "Globallink Transportation",
+    legalName: "Global Link Transportation",
     /** Tagline used in page titles and meta. */
     tagline: "Chauffeured cars, wherever business takes you",
   },

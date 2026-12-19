@@ -141,6 +141,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "google-site-verification", content: "FmUjN14VG-FCeibn0f8m9RWKnfMg5JlwVLFuv2e36P0" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: "https://globallinktransport.com/og-image.png" },
+      { name: "twitter:image", content: "https://globallinktransport.com/og-image.png" },
       { name: "theme-color", content: "#0F1B2D" },
       { name: "mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-capable", content: "yes" },

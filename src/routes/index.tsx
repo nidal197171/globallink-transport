@@ -37,21 +37,21 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "San Francisco Limo & Black Car Service | SFO Airport Transfers | Global Link",
+        title: "San Francisco Limo Service | SFO Airport | Global Link",
       },
       {
         name: "description",
         content:
-          "Luxury black car & limo service in San Francisco & the Bay Area. SFO, OAK & SJC airport transfers with flight tracking. Fixed fares, vetted chauffeurs. Book online in 2 minutes.",
+          "Black car & limo service in San Francisco & the Bay Area. SFO, OAK & SJC transfers with flight tracking, fixed fares. Book online in 2 minutes.",
       },
       {
         property: "og:title",
-        content: "San Francisco Limo & Black Car Service | SFO Airport Transfers | Global Link",
+        content: "San Francisco Limo Service | SFO Airport | Global Link",
       },
       {
         property: "og:description",
         content:
-          "Luxury black car & limo service in San Francisco & the Bay Area. SFO, OAK & SJC airport transfers with flight tracking. Fixed fares, vetted chauffeurs. Book online in 2 minutes.",
+          "Black car & limo service in San Francisco & the Bay Area. SFO, OAK & SJC transfers with flight tracking, fixed fares. Book online in 2 minutes.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -167,7 +167,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: "Do you provide corporate transportation for large events?",
-    a: "Yes — we provide corporate transportation for conferences, roadshows, and large events across San Francisco and the Bay Area. Choose Sprinter vans, charter bus, bus rental, and coach service (pricing quoted per trip), coordinated by one dispatch team as complete group transportation, with airport car service for SFO, OAK, and SJC arrivals. An invoice is sent automatically with your confirmation email for every reservation.",
+    a: "Yes — we provide corporate transportation for conferences, roadshows, and large events across San Francisco and the Bay Area. Choose Sprinter vans, charter bus, bus rental, and coach service (pricing quoted per trip), coordinated by one dispatch team as complete group transportation, with airport car service for SFO, OAK, and SJC arrivals and itemized billing for your records.",
   },
   {
     q: "What vehicles are available?",
@@ -179,7 +179,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: "Do you offer hourly service?",
-    a: "Yes — hourly limo and car service is available with a 4-hour minimum, then billed in 30-minute increments after that, which suits wine country tours, wedding limo service, and special nights out across San Francisco and the Bay Area. Hourly rates are Sedan $85/hr, SUV $120/hr, Limo $120/hr, Sprinter $120/hr, and Bus available with a custom quote.",
+    a: "Yes — hourly limo and car service is available with a 4-hour minimum, then billed in 30-minute increments after that, which suits wine country tours, wedding limo service, and special nights out across San Francisco and the Bay Area. Hourly rates are Sedan $85/hr, SUV $120/hr, Limo $120/hr, Sprinter $120/hr, Luxury Sprinter $140/hr, and Limo Sprinter $160/hr; Bus is available with a custom quote.",
   },
   {
     q: "How long will my chauffeur wait at airport pickup?",
@@ -1577,7 +1577,7 @@ const SERVICES: { title: string; img: string; desc: string }[] = [
   {
     title: "Corporate Transportation Service",
     img: "/images/services/corporate.jpg",
-    desc: "Our corporate car service in San Francisco and across the Bay Area supports business travel, executive transfers, and team logistics. Book a town car, black car, or executive car service with a professional chauffeur for SFO airport transfers, client meetings, and roadshows, or arrange group transportation and corporate airport car service for a visiting team. One dedicated dispatch team coordinates every ride across San Francisco, San Mateo, and San Jose — from a single sedan to a full Bay Area fleet for conferences. Enjoy volume rates for corporate accounts. An invoice is sent automatically with your confirmation email for every reservation.",
+    desc: "Our corporate car service in San Francisco and across the Bay Area supports business travel, executive transfers, and team logistics. Book a town car, black car, or executive car service with a professional chauffeur for SFO airport transfers, client meetings, and roadshows, or arrange group transportation and corporate airport car service for a visiting team. One dedicated dispatch team coordinates every ride across San Francisco, San Mateo, and San Jose — from a single sedan to a full Bay Area fleet for conferences. Enjoy volume rates for corporate accounts, with itemized receipts for easy expense reporting.",
   },
   {
     title: "Airport Limo Service",
@@ -1597,7 +1597,7 @@ const SERVICES: { title: string; img: string; desc: string }[] = [
   {
     title: "Special Events & Occasions",
     img: "/images/services/events.jpg",
-    desc: "Special event transportation in San Francisco for weddings, galas, concerts, and sporting events. Our wedding limo service, event transportation, and concert transportation keep your guests arriving together, on time, and in style, with SFO airport transfers for out-of-town guests. We also provide sports game transportation across the Bay Area — football game transportation, baseball game limo service, basketball game transportation, and hockey game transportation — with limos, buses, and charter buses available for every game day. Choose from stretch limousines, SUVs, Sprinter vans, party bus, and charter bus rentals for groups of any size, plus prom limo service for a memorable night out. One dispatch team coordinates every vehicle in San Francisco and the wider Bay Area so your event runs on time.",
+    desc: "Special event transportation in San Francisco for weddings, galas, concerts, and sporting events. Our wedding limo service, event transportation, and concert transportation keep your guests arriving together, on time, and in style, with SFO airport transfers for out-of-town guests. Game days are covered too: ride to the stadium together in a limo, Sprinter, or charter bus and skip parking and post-game traffic. Choose from stretch limousines, SUVs, Sprinter vans, party bus, and charter bus rentals for groups of any size, plus prom limo service for a memorable night out. One dispatch team coordinates every vehicle in San Francisco and the wider Bay Area so your event runs on time.",
   },
 ];
 
@@ -1718,7 +1718,7 @@ function Index() {
           <p>
             <strong>98% on-time</strong> across the {SITE.market.metro} — {SITE.market.airports} included
           </p>
-          <p>Fixed pricing {"\u00A0·\u00A0"} An invoice is sent automatically with your confirmation email for every reservation.</p>
+          <p>Fixed pricing {"\u00A0·\u00A0"} No surge, ever</p>
         </div>
       </div>
 
@@ -1752,7 +1752,6 @@ function Index() {
             <p>
               Every time you book a driver for a colleague or a guest, you're betting on something you don't control:
               will they show up on time, in a clean car, and will your reservation paperwork be easy to find?
-              An invoice is sent automatically with your confirmation email for every reservation.
             </p>
           </div>
           <div className="problem-grid">
@@ -1783,7 +1782,6 @@ function Index() {
               We started because travel managers and event planners were coordinating every ride by hand: one driver
               here, one invoice there, no guarantee on either. Today, we're the one team your company needs for every
               kind of trip across the {SITE.market.metro} — {SITE.market.airports}.
-              An invoice is sent automatically with your confirmation email for every reservation.
             </p>
           </div>
         </div>
@@ -2030,7 +2028,7 @@ function Index() {
             <h2>Managing travel for a team or event?</h2>
             <p>
               Get a dedicated account manager and volume rates for every ride across the{" "}
-              {SITE.market.metro}. An invoice is sent automatically with your confirmation email for every reservation.
+              {SITE.market.metro}, with one itemized bill for the whole team.
             </p>
           </div>
           <div>

@@ -12,13 +12,13 @@ const ADDRESS = SITE.contact.address;
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact | Globallink Transportation" },
+      { title: "Contact | Global Link Transportation" },
       {
         name: "description",
         content:
           "Contact Global Link Transportation for chauffeured transportation in the San Francisco Bay Area: call (415) 787-8776, email info@globallinktransport.com, or visit 405 California Dr, Burlingame, CA 94010.",
       },
-      { property: "og:title", content: "Contact | Globallink Transportation" },
+      { property: "og:title", content: "Contact | Global Link Transportation" },
       {
         property: "og:description",
         content:
