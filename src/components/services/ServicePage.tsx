@@ -25,6 +25,39 @@ function KeywordText({ text }: { text: string }) {
   return <>{nodes}</>;
 }
 
+// Contextual blog guides per service page (real articles only, registry-checked).
+const RELATED_GUIDES: Partial<Record<ServicePath, { slug: string; label: string }[]>> = {
+  "/sfo-airport-limo": [
+    { slug: "best-sfo-car-service", label: "Best SFO car service 2026: prices, compared" },
+    { slug: "sfo-airport-pickup-service", label: "SFO airport pickup service: how it works and what it costs" },
+    { slug: "early-morning-flight-airport-ride-san-francisco", label: "Early-morning flight? Your airport ride, handled" },
+  ],
+  "/wine-country-tours": [
+    { slug: "napa-valley-wine-tour-limo", label: "Napa Valley wine tour limo: a chauffeur day, priced out" },
+    { slug: "napa-valley-one-day-itinerary", label: "The perfect one-day Napa itinerary" },
+    { slug: "napa-vs-sonoma-wine-tour", label: "Napa vs Sonoma wine tour: which to book" },
+  ],
+  "/sfo-to-napa-limo": [
+    { slug: "sfo-to-napa-valley", label: "SFO to Napa Valley transfer guide" },
+    { slug: "napa-to-sfo-airport-transfer", label: "Napa to SFO airport transfer" },
+  ],
+  "/san-francisco-limo-service": [
+    { slug: "how-much-does-a-limo-cost-per-hour", label: "How much does a limo cost per hour?" },
+    { slug: "limo-service-vs-rideshare-cost", label: "Limo service vs rideshare: the real cost" },
+    { slug: "what-to-look-for-in-a-chauffeur-service", label: "What to look for in a chauffeur service" },
+  ],
+  "/oak-airport-limo": [{ slug: "oak-airport-pickup-service", label: "OAK airport pickup service guide" }],
+  "/sjc-airport-limo": [{ slug: "sjc-airport-car-service", label: "SJC airport car service guide" }],
+  "/wedding-limo": [
+    { slug: "wedding-limo-rental-san-francisco-cost", label: "Wedding limo rental in San Francisco: costs" },
+    { slug: "wedding-guest-shuttle-san-francisco", label: "Wedding guest shuttle guide" },
+  ],
+  "/corporate-transportation": [
+    { slug: "corporate-car-service-san-francisco", label: "Corporate car service in San Francisco" },
+    { slug: "financial-roadshow-transportation-san-francisco", label: "Financial roadshow transportation guide" },
+  ],
+};
+
 export function ServicePage({ path }: { path: ServicePath }) {
   const service: ServicePageData = SERVICE_PAGES[path];
   return (
@@ -101,6 +134,18 @@ export function ServicePage({ path }: { path: ServicePath }) {
             <address>{CANONICAL_NAP}</address>
           </div>
         </section>
+        {RELATED_GUIDES[path] && (
+          <section className="service-related" aria-label="Related guides">
+            <div className="wrap">
+              <h2>Guides for this trip</h2>
+              <nav aria-label="Related blog guides" className="service-related-links">
+                {RELATED_GUIDES[path]!.map((g) => (
+                  <a key={g.slug} href={`/blog/${g.slug}`}>{g.label}<span aria-hidden="true">↗</span></a>
+                ))}
+              </nav>
+            </div>
+          </section>
+        )}
         <section className="service-related">
           <div className="wrap">
             <h2>More from Global Link</h2>

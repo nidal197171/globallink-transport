@@ -57,6 +57,21 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "https://globallinktransport.com/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "VideoObject",
+          name: "Global Link Transportation — chauffeur service in the San Francisco Bay Area",
+          description:
+            "A glimpse of a Global Link ride, from airport pickup to final drop-off, with a vetted chauffeur.",
+          thumbnailUrl: "https://globallinktransport.com/videos/global-link-promo-poster.jpg",
+          contentUrl: "https://globallinktransport.com/videos/global-link-promo.mp4",
+          duration: "PT10S",
+        }),
+      },
+    ],
   }),
   component: Index,
 });
@@ -752,8 +767,7 @@ function BookingCard() {
             </>
           ) : isQuoteOnly ? (
             <>
-              your quote request and signed agreement are ready to send. Our dispatch team will reply with your price
-              shortly.{" "}
+              your quote request and signed agreement are ready to send. Bus and coach trips are quoted per group, so our dispatch team will reply with your price shortly. Sedan, SUV, limousine and Sprinter trips price instantly online at a fixed fare.{" "}
             </>
           ) : (
             <>
@@ -1259,8 +1273,7 @@ function BookingCard() {
       {isQuoteOnly ? (
         <>
           <p style={{ fontSize: 12.5, color: "var(--steel)", marginTop: 14, lineHeight: 1.55 }}>
-            {VEHICLE_LABEL[vehicle]} trips are quoted per group — no payment is due now. Send your request and our
-            dispatch team will reply with your price.
+            {VEHICLE_LABEL[vehicle]} trips are quoted per group — no payment is due now. Send your request and our dispatch team will reply with your price. (Sedan, SUV, limousine and Sprinter trips book instantly online at a fixed fare.)
           </p>
           <button className="btn btn-brass" id="reserveSubmit" onClick={submitCard} disabled={paying}>
             {submitted ? "Request sent ✓" : "Send reservation request"}
@@ -1703,6 +1716,7 @@ function Index() {
           <video
             className="promo-video-frame"
             src="/videos/global-link-promo.mp4"
+            poster="/videos/global-link-promo-poster.jpg"
             autoPlay
             muted
             loop
@@ -2104,30 +2118,6 @@ function Index() {
         </div>
       </section>
 
-      <section id="fleetsites">
-        <div className="wrap" style={{ maxWidth: 720 }}>
-          <div className="section-head" style={{ textAlign: "center" }}>
-            <img
-              src="/fleetsites-logo.webp"
-              alt="FleetSites"
-              style={{ width: 96, height: 96, objectFit: "contain", marginBottom: 12 }}
-            />
-            <h2>Need a website for your business?</h2>
-            <p>
-              This site was built by <strong>FleetSites</strong>. We build high-converting websites for transportation
-              companies — online booking, instant quotes, payments — and websites for <strong>any</strong> business.
-            </p>
-          </div>
-          <div className="drive-req">
-            <div className="drive-req-item">{CheckIcon}$1,500 one-time setup</div>
-            <div className="drive-req-item">{CheckIcon}$200/month care plan — hosting, updates, support</div>
-            <div className="drive-req-item">{CheckIcon}Booking, quotes &amp; payments built in</div>
-          </div>
-          <p style={{ textAlign: "center", marginTop: 20 }}>
-            <a href="mailto:fleetsites1@gmail.com">Email us at fleetsites1@gmail.com</a> or call {PHONE} to get started.
-        </p>
-        </div>
-      </section>
 
       <section id="areas" className="areas">
         <div className="wrap">

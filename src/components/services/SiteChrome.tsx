@@ -152,8 +152,17 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
             <div>
               <h4>Contact</h4>
               <ul>
-                <li>{PHONE}</li>
-                <li>{EMAIL}</li>
+                <li>
+                  <address style={{ fontStyle: "normal" }}>
+                    {SITE.brand.legalName} · 405 California Dr, Burlingame, CA 94010
+                  </address>
+                </li>
+                <li>
+                  <a href={PHONE_HREF}>{PHONE}</a>
+                </li>
+                <li>
+                  <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+                </li>
                 <li>Available 24/7</li>
               </ul>
             </div>
@@ -174,7 +183,16 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
             </div>
           </div>
           <div className="foot-bottom">
-            <span>© 2026 {SITE.brand.legalName}. All rights reserved.</span>
+            <span>
+              © 2026 {SITE.brand.legalName}. All rights reserved.{" "}
+              <a
+                href="mailto:fleetsites1@gmail.com"
+                rel="nofollow"
+                style={{ color: "rgba(255,255,255,0.7)", textDecoration: "underline" }}
+              >
+                Need a website? FleetSites builds booking sites — $1,500 setup + $200/mo
+              </a>
+            </span>
             <span>
               Licensed for-hire chauffeur network {"\u00A0·\u00A0"}{" "}
               <a href={home ? "#drive" : "/#drive"} style={{ color: "rgba(255,255,255,0.7)", textDecoration: "underline" }}>
