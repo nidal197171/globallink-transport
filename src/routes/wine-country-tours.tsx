@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ServicePage } from "@/components/services/ServicePage";
-import { SERVICE_PAGES } from "@/data/service-pages";
+import { SERVICE_PAGES, faqPageJsonLd } from "@/data/service-pages";
 
 const service = SERVICE_PAGES["/wine-country-tours"];
 const url = "https://globallinktransport.com/wine-country-tours";
@@ -17,6 +17,7 @@ export const Route = createFileRoute("/wine-country-tours")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: url }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(faqPageJsonLd("/wine-country-tours")) }],
   }),
   component: Page,
 });

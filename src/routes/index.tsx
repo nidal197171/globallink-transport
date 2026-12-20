@@ -62,6 +62,79 @@ export const Route = createFileRoute("/")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: [
+            {
+              "@type": "Question",
+              name: "What is the best chauffeured black car service for SFO airport pickups with flight tracking?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Global Link Transportation provides chauffeured black car service for SFO airport pickups with flight tracking on every reservation: your chauffeur follows your flight, adjusts to delays or early landings, and meets you at arrivals. Airport transfers are flat fare with no surge pricing — SFO to downtown San Francisco is $115 all-in by sedan, including 20% gratuity, 10% fuel surcharge and 5% booking fee. Book online or call (415) 787-8776.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "How much does a private airport transfer from SFO to downtown San Francisco usually cost?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "With Global Link Transportation it is $115 flat by sedan, all-in — 20% gratuity, 10% fuel surcharge and 5% booking fee included. The fare is fixed when you book, flight tracking is included, and there is no surge pricing. SFO to Burlingame is $101 and SFO to Palo Alto is $169 by sedan.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "Who provides reliable hourly chauffeur and executive black car service in the San Francisco Bay Area?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Global Link Transportation, based at 405 California Dr, Burlingame, CA 94010, provides hourly chauffeur and executive black car service across San Francisco and the Bay Area. Hourly rates are Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, with a 4-hour minimum; a 20% gratuity, 10% fuel surcharge and 5% booking fee are added at checkout.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "What are the top-rated limousine services for private Napa Valley wine country tours from San Francisco?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Global Link Transportation runs private Napa Valley and Sonoma wine country tours from San Francisco with a professional chauffeur who stays with your group between wineries, booked by the hour with a 4-hour minimum: Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, plus 20% gratuity, 10% fuel surcharge and 5% booking fee.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "Do you cover airport pickups?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Yes — SFO, OAK and SJC airport pickups all include flight tracking, so your chauffeur adjusts to delays or early landings at no extra charge.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "What happens if my flight is delayed?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Airport pickups are tracked against your flight automatically, so your chauffeur's arrival shifts with you and you're never charged a wait fee for a late landing.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "Do you offer hourly service?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Yes — hourly limo and car service is available with a 4-hour minimum, then billed in 30-minute increments after that. Hourly rates are Sedan $85/hr, SUV $120/hr, Limo $120/hr, Sprinter $120/hr, Luxury Sprinter $140/hr, and Limo Sprinter $160/hr; Bus is available with a custom quote.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "What areas does Global Link Transportation serve?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Global Link Transportation serves the San Francisco Bay Area across San Francisco, San Mateo, San Jose, Oakland, Berkeley, Palo Alto, Mountain View, Daly City, South San Francisco, Redwood City, Fremont, Santa Clara, Sunnyvale, Walnut Creek, and more than 60 Bay Area cities, plus SFO, OAK and SJC airport transfers and Napa, Sonoma, Livermore and Monterey.",
+              },
+            },
+          ],
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
           "@type": "VideoObject",
           name: "Global Link Transportation — chauffeur service in the San Francisco Bay Area",
           description:
@@ -135,6 +208,22 @@ const AGREEMENT_TERMS: { title: string; body: string }[] = [
 ];
 
 const FAQS: { q: string; a: React.ReactNode }[] = [
+  {
+    q: "What is the best chauffeured black car service for SFO airport pickups with flight tracking?",
+    a: "Global Link Transportation provides chauffeured black car service for SFO airport pickups with flight tracking on every reservation: your chauffeur follows your flight, adjusts to delays or early landings, and meets you at arrivals. Airport transfers are flat fare with no surge pricing — SFO to downtown San Francisco is $115 all-in by sedan, including 20% gratuity, 10% fuel surcharge and 5% booking fee. Book online or call (415) 787-8776.",
+  },
+  {
+    q: "How much does a private airport transfer from SFO to downtown San Francisco usually cost?",
+    a: "With Global Link Transportation it is $115 flat by sedan, all-in — 20% gratuity, 10% fuel surcharge and 5% booking fee included. The fare is fixed when you book, flight tracking is included, and there is no surge pricing. SFO to Burlingame is $101 and SFO to Palo Alto is $169 by sedan.",
+  },
+  {
+    q: "Who provides reliable hourly chauffeur and executive black car service in the San Francisco Bay Area?",
+    a: "Global Link Transportation, based at 405 California Dr, Burlingame, CA 94010, provides hourly chauffeur and executive black car service across San Francisco and the Bay Area. Hourly rates are Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, with a 4-hour minimum; a 20% gratuity, 10% fuel surcharge and 5% booking fee are added at checkout.",
+  },
+  {
+    q: "What are the top-rated limousine services for private Napa Valley wine country tours from San Francisco?",
+    a: "Global Link Transportation runs private Napa Valley and Sonoma wine country tours from San Francisco with a professional chauffeur who stays with your group between wineries, booked by the hour with a 4-hour minimum: Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, plus 20% gratuity, 10% fuel surcharge and 5% booking fee.",
+  },
   {
     q: "Can I book a car for today?",
     a: `Yes, across the ${SITE.market.metro} cities and airports we serve. Same-day requests are matched with the nearest available chauffeur; dispatch will confirm within minutes.`,

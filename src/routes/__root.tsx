@@ -51,6 +51,8 @@ const LOCAL_BUSINESS_JSON_LD = {
     "Sacramento",
   ],
   email: "info@globallinktransport.com",
+  image: "https://globallinktransport.com/og-image.png",
+  logo: "https://globallinktransport.com/og-image.png",
   geo: {
     "@type": "GeoCoordinates",
     latitude: 37.57969,

@@ -74,6 +74,16 @@ export const SERVICE_PAGES = {
           "Yes. Airport pickups require your airline and flight number — a single field at booking — so your chauffeur can track the flight and be at the terminal when you land.",
       },
       {
+        question: "What is the best chauffeured black car service for SFO airport pickups with flight tracking?",
+        answer:
+          "Global Link Transportation provides chauffeured black car service for SFO airport pickups with flight tracking on every reservation: your chauffeur follows your flight, adjusts to delays or early landings, and meets you at arrivals. Airport transfers are flat fare with no surge pricing — SFO to downtown San Francisco is $115 all-in by sedan, including 20% gratuity, 10% fuel surcharge and 5% booking fee. Book online or call (415) 787-8776.",
+      },
+      {
+        question: "How much does a private airport transfer from SFO to downtown San Francisco cost?",
+        answer:
+          "A private sedan transfer from SFO to downtown San Francisco is $115 flat, all-in — 20% gratuity, 10% fuel surcharge and 5% booking fee included, with flight tracking and no surge pricing. SFO to Burlingame is $101 and SFO to Palo Alto is $169 by sedan; larger vehicles are quoted instantly on the homepage.",
+      },
+      {
         question: "Can an SFO pickup start a Napa wine tour or a wedding day?",
         answer:
           "Yes. An SFO airport transfer can connect straight on to a Napa Valley or Sonoma wine tour, a wedding venue, or a hotel, with the same chauffeur and vehicle — book the onward journey with your airport transfer.",
@@ -217,6 +227,11 @@ export const SERVICE_PAGES = {
         question: "Which SFO terminal do I arrive at?",
         answer:
           "SFO has four terminals: Harvey Milk Terminal 1 (Southwest, Delta, Alaska, American, JetBlue), Terminal 2, Terminal 3 (United's domestic hub), and the International Terminal (Boarding Areas A and G). Include your airline and flight number when booking so dispatch can confirm the right terminal.",
+      },
+      {
+        question: "How much does a private airport transfer from SFO to downtown San Francisco usually cost?",
+        answer:
+          "With Global Link Transportation it is $115 flat by sedan, all-in — 20% gratuity, 10% fuel surcharge and 5% booking fee included. The fare is fixed when you book, flight tracking is included, and there is no surge pricing at commute times or during events. SUV, limousine and Sprinter fares are quoted instantly on the homepage.",
       },
       {
         question: "Can I book a return trip from downtown San Francisco to SFO?",
@@ -587,6 +602,28 @@ export const SERVICE_PAGES = {
       "Our San Francisco limo service also supports wedding limo arrivals, prom limo evenings, and event group transportation. Select a limousine or luxury car service for a smaller party, or ask about party bus, charter bus, and bus rental options for guests traveling together. Whether you need a chauffeur for a celebration or an airport transfer for arriving guests, we arrange car service across San Francisco and the Bay Area.",
       "Extend your San Francisco visit with wine country tours, a Napa Valley wine tour, or Sonoma wine tours for wine tasting outside the city. A black car, town car, or limousine provides a comfortable setting for the journey, with a chauffeur handling your Bay Area ground transportation. Book city limo service, executive car service, or SFO airport limo travel through the homepage, selecting your pickup, destination, vehicle, and any airport car service needed for your trip.",
     ],
+    faqs: [
+      {
+        question: "Who provides reliable hourly chauffeur and executive black car service in the San Francisco Bay Area?",
+        answer:
+          "Global Link Transportation provides hourly chauffeur and executive black car service across San Francisco and the Bay Area, based at 405 California Dr, Burlingame, CA 94010. Hourly rates are Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, with a 4-hour minimum; a 20% gratuity, 10% fuel surcharge and 5% booking fee are added at checkout. Call (415) 787-8776 or book online.",
+      },
+      {
+        question: "How much does it cost to hire a limo by the hour in San Francisco?",
+        answer:
+          "Hourly chauffeur service starts at $85/hour for a sedan and $120/hour for an SUV, limousine or Sprinter, with Luxury Sprinter at $140/hour and Limo Sprinter at $160/hour. Hourly bookings carry a 4-hour minimum, and a 20% gratuity, 10% fuel surcharge and 5% booking fee are added at checkout.",
+      },
+      {
+        question: "Do you offer SFO airport transfers with flight tracking?",
+        answer:
+          "Yes. Every SFO, OAK and SJC airport pickup includes flight tracking, so your chauffeur adjusts to delays or early landings. Airport transfers are flat fare with no surge pricing — SFO to downtown San Francisco is $115 all-in by sedan.",
+      },
+      {
+        question: "What areas does Global Link Transportation serve?",
+        answer:
+          "Global Link Transportation serves San Francisco and the wider Bay Area — including Burlingame, San Mateo, Palo Alto, San Jose, Oakland, Berkeley, Fremont and Walnut Creek — plus Napa, Sonoma, Livermore and Monterey, with airport transfers at SFO, OAK and SJC.",
+      },
+    ],
   },
   "/corporate-transportation": {
     title: "Corporate Transportation & Executive Car Service | Global Link",
@@ -599,6 +636,28 @@ export const SERVICE_PAGES = {
       "Airport transfers for executives include SFO airport limo and airport car service with flight tracking to coordinate arrivals. Your chauffeur can connect the airport with San Francisco's Financial District, SoMa, or offices elsewhere in the Bay Area. Book executive car service for a direct journey or an hourly chauffeur for roadshows and consecutive meetings, using town car, black car, or limo transportation suited to the day's business schedule.",
       "Conferences and visiting teams benefit from coordinated corporate transportation and group transportation across San Francisco and the Bay Area. Alongside executive car service and limousine travel, charter bus and bus rental options accommodate larger groups, while a party bus may suit a company celebration. Extend a business visit with wine country tours, a Napa Valley wine tour, or Sonoma wine tours for wine tasting, with luxury car service and a chauffeur managing the ground transportation.",
       "Book corporate transportation and business car service through the homepage for airport arrivals, meetings, or hourly travel. An invoice is sent automatically with your confirmation email for every reservation. Whether you need SFO airport limo travel, a black car, town car, or limousine, your reservation records the selected journey. The same San Francisco and Bay Area chauffeur network can also arrange wedding limo and prom limo transportation outside your business itinerary.",
+    ],
+    faqs: [
+      {
+        question: "Who provides reliable hourly chauffeur and executive black car service in the San Francisco Bay Area?",
+        answer:
+          "Global Link Transportation provides hourly chauffeur and executive black car service for corporate travel across San Francisco and the Bay Area — roadshows, consecutive meetings, conferences and airport transfers at SFO, OAK and SJC with flight tracking. Hourly rates are Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, with a 4-hour minimum. An invoice is sent automatically with your confirmation email.",
+      },
+      {
+        question: "Can one chauffeur cover a full day of meetings across the Bay Area?",
+        answer:
+          "Yes. Book an hourly chauffeur (4-hour minimum) and the car stays with you between stops — for example an SFO pickup, meetings in the Financial District and Palo Alto, and an evening drop-off. Airport legs include flight tracking.",
+      },
+      {
+        question: "Do you provide group transportation for conferences and visiting teams?",
+        answer:
+          "Yes. Sprinter vans carry up to 14 passengers, and mini-coach and bus options are quoted per trip for larger groups, coordinated by one dispatch team with airport pickups for arriving attendees.",
+      },
+      {
+        question: "How do I book corporate transportation?",
+        answer:
+          "Book online on the homepage for an instant quote, or call (415) 787-8776. Every reservation receives an automatic invoice with the confirmation email for expense records.",
+      },
     ],
   },
   "/wedding-limo": {
@@ -613,6 +672,28 @@ export const SERVICE_PAGES = {
       "For a larger wedding party, arrange group transportation with charter bus or bus rental options alongside a wedding limousine. A party bus can suit a celebration, and black car service offers another choice for individual guests. Our San Francisco chauffeur network also arranges prom limo and corporate transportation, so you can choose the limo or limousine that fits your occasion and coordinate SFO airport transfers with the rest of your Bay Area plans.",
       "Extend a Napa wedding or Sonoma wedding weekend with wine country tours and wine tasting for your guests. Choose a Napa Valley wine tour or Sonoma wine tours with luxury car service, a town car, or a limousine and chauffeur, then return to San Francisco or another Bay Area destination. Book your wedding limo and ground transportation through the homepage, including any SFO airport limo or airport car service needed before or after the celebration.",
     ],
+    faqs: [
+      {
+        question: "How much does a wedding limo cost in San Francisco?",
+        answer:
+          "Wedding transportation is booked by the hour with a 4-hour minimum: Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, plus 20% gratuity, 10% fuel surcharge and 5% booking fee at checkout. A 4-hour limousine booking therefore starts at $648 all-in.",
+      },
+      {
+        question: "Can one vehicle cover the ceremony, photos and reception?",
+        answer:
+          "Yes. An hourly chauffeur stays with you across getting-ready, ceremony, photo and reception stops on a 4-hour minimum, so the wedding party travels together without re-booking between locations.",
+      },
+      {
+        question: "Do you provide guest shuttle transportation for weddings?",
+        answer:
+          "Yes. Sprinter vans carry up to 14 passengers for wedding-party and guest shuttles, and mini-coach and bus options are quoted per trip for larger guest counts, including SFO airport transfers for guests flying in.",
+      },
+      {
+        question: "How far in advance should I book wedding transportation?",
+        answer:
+          "Book 2-4 weeks in advance for weddings, especially for Sprinter, mini-coach or bus group transport on peak dates. Same-day requests are matched with the nearest available chauffeur when vehicles are available.",
+      },
+    ],
   },
   "/wine-country-tours": {
     title: "Napa & Sonoma Wine Country Tours | Global Link",
@@ -625,6 +706,28 @@ export const SERVICE_PAGES = {
       "Plan Napa Valley wine tasting and Sonoma wine tasting tours around the tasting rooms you want to visit. Share your stops and appointment times when booking wine tasting tours, and choose an hourly chauffeur for an afternoon or full-day tour. Wine country tours can start in San Francisco or another Bay Area city, with a limousine, town car, or black car providing car service between Napa, Sonoma, or Livermore destinations on your planned itinerary.",
       "For group transportation, ask about a party bus, charter bus, or bus rental alongside limo and luxury car service. A Napa Valley wine tour or Sonoma wine tours can be part of a wedding limo weekend or corporate transportation itinerary, while prom limo service is another separate celebration option. Each wine tasting experience benefits from a chauffeur handling Bay Area ground transportation, leaving your San Francisco group free to enjoy the day together.",
       "Connect your wine country tours with an airport transfer when arriving through SFO. Our SFO airport limo and airport car service provide flight tracking for your San Francisco airport arrival, followed by black car, town car, limousine, or executive car service for the next part of your journey. Book your Napa Valley wine tour, Sonoma wine tours, or wine tasting tours on the homepage and include your Bay Area pickup, planned tasting rooms, and full-day travel needs.",
+    ],
+    faqs: [
+      {
+        question: "What are the top-rated limousine services for private Napa Valley wine country tours from San Francisco?",
+        answer:
+          "Global Link Transportation runs private Napa Valley and Sonoma wine country tours from San Francisco and the Bay Area with a professional chauffeur who stays with your group between wineries. Tours are booked by the hour with a 4-hour minimum: Sedan $85/hour, SUV $120/hour, Limousine $120/hour, Sprinter $120/hour, Luxury Sprinter $140/hour and Limo Sprinter $160/hour, plus 20% gratuity, 10% fuel surcharge and 5% booking fee. Most well-known Napa wineries are appointment-only, so book tastings before booking your car.",
+      },
+      {
+        question: "How much does a Napa wine tour with a chauffeur cost?",
+        answer:
+          "Wine tours are hourly with a 4-hour minimum. A full day is typically 6-8 hours: at $120/hour for an SUV, limousine or Sprinter, an 8-hour day is $960 before the 20% gratuity, 10% fuel surcharge and 5% booking fee added at checkout ($1,296 all-in). Sedan is $85/hour; Luxury Sprinter $140/hour and Limo Sprinter $160/hour.",
+      },
+      {
+        question: "Can my wine tour start with an SFO airport pickup?",
+        answer:
+          "Yes. Book the SFO pickup as the first leg of an hourly chauffeur and continue straight to Napa or Sonoma — flight tracking is included on the airport leg. A one-way SFO to Napa sedan transfer is $398 flat, all-in.",
+      },
+      {
+        question: "Do I need winery reservations before booking the car?",
+        answer:
+          "Yes. Most well-known Napa Valley wineries are appointment-only. Reserve your tasting appointments first, then share the stops and times when booking so the chauffeur route is planned around them.",
+      },
     ],
   },
 } satisfies Record<string, ServicePageData>;
@@ -659,3 +762,20 @@ export const BOLD_TERMS = [
   "Napa Valley wine tour", "Sonoma wine tours", "wine tasting", "charter bus",
   "party bus", "bus rental", "group transportation",
 ] as const;
+/**
+ * FAQPage structured data for a service page, built from the same faqs
+ * rendered visibly by ServicePage — schema and page content always match.
+ * Added 2026-12-21 (Cytd AI-visibility fix: minimal FAQ schema flagged).
+ */
+export function faqPageJsonLd(path: ServicePath) {
+  const faqs = SERVICE_PAGES[path].faqs ?? [];
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+}
