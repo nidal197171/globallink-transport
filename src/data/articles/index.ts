@@ -42,6 +42,7 @@ import { article as tipLimoDriver } from "./how-much-to-tip-a-limo-driver";
 import { article as sonomaSts } from "./sonoma-county-airport-sts-car-service";
 import { article as healdsburgChauffeur } from "./healdsburg-wine-tour-chauffeur";
 import { article as pebbleBeachGolf } from "./pebble-beach-golf-transportation";
+import { article as stanfordParentsWeekend } from "./stanford-university-car-service-parents-weekend";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -94,6 +95,7 @@ export const articles: Article[] = [
   sonomaSts,
   healdsburgChauffeur,
   pebbleBeachGolf,
+  stanfordParentsWeekend,
 ];
 
 export function getArticle(slug: string): Article | undefined {
