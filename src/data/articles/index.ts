@@ -43,6 +43,7 @@ import { article as sonomaSts } from "./sonoma-county-airport-sts-car-service";
 import { article as healdsburgChauffeur } from "./healdsburg-wine-tour-chauffeur";
 import { article as pebbleBeachGolf } from "./pebble-beach-golf-transportation";
 import { article as stanfordParentsWeekend } from "./stanford-university-car-service-parents-weekend";
+import { article as sfoPrivateJetFbo } from "./sfo-private-jet-fbo-car-service";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -96,6 +97,7 @@ export const articles: Article[] = [
   healdsburgChauffeur,
   pebbleBeachGolf,
   stanfordParentsWeekend,
+  sfoPrivateJetFbo,
 ];
 
 export function getArticle(slug: string): Article | undefined {
