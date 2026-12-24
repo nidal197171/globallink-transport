@@ -45,6 +45,7 @@ import { article as pebbleBeachGolf } from "./pebble-beach-golf-transportation";
 import { article as stanfordParentsWeekend } from "./stanford-university-car-service-parents-weekend";
 import { article as sfoPrivateJetFbo } from "./sfo-private-jet-fbo-car-service";
 import { article as napaCorporateRetreat } from "./napa-corporate-retreat-transportation";
+import { article as greekTheatreBerkeley } from "./greek-theatre-berkeley-concert-transportation";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -100,6 +101,7 @@ export const articles: Article[] = [
   stanfordParentsWeekend,
   sfoPrivateJetFbo,
   napaCorporateRetreat,
+  greekTheatreBerkeley,
 ];
 
 export function getArticle(slug: string): Article | undefined {
