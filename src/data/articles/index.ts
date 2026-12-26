@@ -47,6 +47,7 @@ import { article as sfoPrivateJetFbo } from "./sfo-private-jet-fbo-car-service";
 import { article as napaCorporateRetreat } from "./napa-corporate-retreat-transportation";
 import { article as greekTheatreBerkeley } from "./greek-theatre-berkeley-concert-transportation";
 import { article as familyAirportTransferSfo } from "./family-airport-transfer-sfo";
+import { article as graduationLimo } from "./graduation-limo-rental-bay-area";
 
 export type { Article, ArticleBlock, ArticleFaq } from "./types";
 
@@ -104,6 +105,7 @@ export const articles: Article[] = [
   napaCorporateRetreat,
   greekTheatreBerkeley,
   familyAirportTransferSfo,
+  graduationLimo,
 ];
 
 export function getArticle(slug: string): Article | undefined {
